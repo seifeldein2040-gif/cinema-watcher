@@ -1,0 +1,41 @@
+name: watcher
+on:
+  schedule:
+    - cron: "*/5 * * * *"
+  workflow_dispatch:
+    inputs:
+      dump:
+        description: "تيست: ابعت كل الموجود دلوقتي"
+        type: boolean
+        default: false
+permissions:
+  contents: write
+concurrency:
+  group: watcher
+  cancel-in-progress: false
+jobs:
+  run:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install
+        run: |
+          pip install requests beautifulsoup4 playwright curl_cffi
+          which google-chrome || playwright install --with-deps chromium
+      - name: Run
+        run: python watcher.py
+        env:
+          BOT_TOKEN: ${{ secrets.BOT_TOKEN }}
+          CHAT_ID: ${{ secrets.CHAT_ID }}
+          DUMP: ${{ inputs.dump }}
+      - name: Save state
+        if: always()
+        run: |
+          git config user.name "bot"
+          git config user.email "bot@users.noreply.github.com"
+          [ -f state.json ] && git add state.json
+          git diff --cached --quiet || (git commit -m "update state" && git pull --rebase && git push)

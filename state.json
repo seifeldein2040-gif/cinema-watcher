@@ -1,4 +1,186 @@
 {
+ "Mava": {
+  "bamboo-brush": {
+   "available": true,
+   "title": "Bamboo wooden brush",
+   "url": "https://mavabrand.com/products/bamboo-brush"
+  },
+  "beige-washed-denim-cap-copy": {
+   "available": true,
+   "title": "Black cap",
+   "url": "https://mavabrand.com/products/beige-washed-denim-cap-copy"
+  },
+  "black-cap-copy": {
+   "available": true,
+   "title": "Red washed denim cap",
+   "url": "https://mavabrand.com/products/black-cap-copy"
+  },
+  "black-magic": {
+   "available": false,
+   "title": "Black magic hair oil",
+   "url": "https://mavabrand.com/products/black-magic"
+  },
+  "complete-hair-care-bundle": {
+   "available": false,
+   "title": "Complete hair care bundle 50 ml",
+   "url": "https://mavabrand.com/products/complete-hair-care-bundle"
+  },
+  "complete-hair-care-bundle-100-ml": {
+   "available": false,
+   "title": "Complete hair care bundle 100 ml",
+   "url": "https://mavabrand.com/products/complete-hair-care-bundle-100-ml"
+  },
+  "derma-stamp": {
+   "available": true,
+   "title": "Derma stamp",
+   "url": "https://mavabrand.com/products/derma-stamp"
+  },
+  "dermaroller": {
+   "available": true,
+   "title": "Dermaroller",
+   "url": "https://mavabrand.com/products/dermaroller"
+  },
+  "fantasia": {
+   "available": true,
+   "title": "Fantasia hair growth spray",
+   "url": "https://mavabrand.com/products/fantasia"
+  },
+  "green-mava-caps": {
+   "available": true,
+   "title": "Green- Mava Caps",
+   "url": "https://mavabrand.com/products/green-mava-caps"
+  },
+  "green-mava-caps-copy": {
+   "available": true,
+   "title": "Grey- Mava Caps",
+   "url": "https://mavabrand.com/products/green-mava-caps-copy"
+  },
+  "hair-life-spray": {
+   "available": false,
+   "title": "Hair life spray",
+   "url": "https://mavabrand.com/products/hair-life-spray"
+  },
+  "hair-oil-comb-applicator": {
+   "available": false,
+   "title": "Hair oil comb applicator",
+   "url": "https://mavabrand.com/products/hair-oil-comb-applicator"
+  },
+  "healthy-hair-bundle-1": {
+   "available": false,
+   "title": "Healthy hair bundle 50 ml",
+   "url": "https://mavabrand.com/products/healthy-hair-bundle-1"
+  },
+  "healthy-hair-bundle-100-ml": {
+   "available": false,
+   "title": "Healthy hair bundle 100 ml",
+   "url": "https://mavabrand.com/products/healthy-hair-bundle-100-ml"
+  },
+  "heaven-detox-scalp-scrub": {
+   "available": true,
+   "title": "Heaven detox scalp scrub",
+   "url": "https://mavabrand.com/products/heaven-detox-scalp-scrub"
+  },
+  "herbal-miracle-touch": {
+   "available": true,
+   "title": "Herbal Miracle touch hair oil",
+   "url": "https://mavabrand.com/products/herbal-miracle-touch"
+  },
+  "light-gray-washed-denim-cap": {
+   "available": true,
+   "title": "Light gray washed denim cap",
+   "url": "https://mavabrand.com/products/light-gray-washed-denim-cap"
+  },
+  "light-gray-washed-denim-cap-copy": {
+   "available": true,
+   "title": "Beige washed denim cap",
+   "url": "https://mavabrand.com/products/light-gray-washed-denim-cap-copy"
+  },
+  "literally-just-a-girl-tote-bag": {
+   "available": true,
+   "title": "Literally just a girl tote bag",
+   "url": "https://mavabrand.com/products/literally-just-a-girl-tote-bag"
+  },
+  "mayar-s-favourites-1": {
+   "available": false,
+   "title": "Mayar’s favourites 50 ml",
+   "url": "https://mavabrand.com/products/mayar-s-favourites-1"
+  },
+  "mayar-s-favourites-100-ml": {
+   "available": false,
+   "title": "Mayar’s favourites 100 ml",
+   "url": "https://mavabrand.com/products/mayar-s-favourites-100-ml"
+  },
+  "merida": {
+   "available": false,
+   "title": "Merida",
+   "url": "https://mavabrand.com/products/merida"
+  },
+  "miracle-touch": {
+   "available": true,
+   "title": "Miracle touch",
+   "url": "https://mavabrand.com/products/miracle-touch"
+  },
+  "mulan": {
+   "available": false,
+   "title": "Mulan hair oil",
+   "url": "https://mavabrand.com/products/mulan"
+  },
+  "pink-mava-caps": {
+   "available": true,
+   "title": "Pink - Mava Caps",
+   "url": "https://mavabrand.com/products/pink-mava-caps"
+  },
+  "pink-mava-caps-copy": {
+   "available": true,
+   "title": "Beige - Mava Caps",
+   "url": "https://mavabrand.com/products/pink-mava-caps-copy"
+  },
+  "portable-high-frequency-wand": {
+   "available": true,
+   "title": "Portable high frequency wand",
+   "url": "https://mavabrand.com/products/portable-high-frequency-wand"
+  },
+  "procap": {
+   "available": true,
+   "title": "Thermal procap",
+   "url": "https://mavabrand.com/products/procap"
+  },
+  "rapunzel": {
+   "available": false,
+   "title": "Rapunzel hair growth oil",
+   "url": "https://mavabrand.com/products/rapunzel"
+  },
+  "renewed-growth-spray": {
+   "available": true,
+   "title": "Renewed growth spray",
+   "url": "https://mavabrand.com/products/renewed-growth-spray"
+  },
+  "slicon-scalp-brush": {
+   "available": true,
+   "title": "slicon scalp brush",
+   "url": "https://mavabrand.com/products/slicon-scalp-brush"
+  },
+  "that-girl-tote-bag": {
+   "available": true,
+   "title": "THAT GIRL tote bag",
+   "url": "https://mavabrand.com/products/that-girl-tote-bag"
+  },
+  "the-mava-tote-bag": {
+   "available": false,
+   "title": "Mava tote bag",
+   "url": "https://mavabrand.com/products/the-mava-tote-bag"
+  },
+  "the-ultimate-hair-growth-bundle-1": {
+   "available": false,
+   "title": "The ultimate hair growth bundle 50 ml",
+   "url": "https://mavabrand.com/products/the-ultimate-hair-growth-bundle-1"
+  },
+  "the-ultimate-hair-growth-bundle-100-ml": {
+   "available": false,
+   "title": "The ultimate hair growth bundle 100 ml",
+   "url": "https://mavabrand.com/products/the-ultimate-hair-growth-bundle-100-ml"
+  }
+ },
  "Premiere": {
   "https://www.premiere-cinemas.com/coming-soon-movie-details/295/1": {
    "bookable": false,

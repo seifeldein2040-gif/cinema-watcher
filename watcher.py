@@ -11,7 +11,7 @@ BOT_TOKEN = os.getenv("BOT_TOKEN", "")
 CHAT_ID = os.getenv("CHAT_ID", "")
 INTERVAL = 300  # بالثواني، للوضع loop
 HEADLESS = os.getenv("HEADLESS", "1") != "0"
-STATE_FILE = "state.json"
+STATE_FILE = os.getenv("STATE_FILE", "state.json")
 UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/124.0 Safari/537.36"
 HEADERS = {"User-Agent": UA}
 
@@ -57,6 +57,11 @@ WATCHERS = [
         "render": True,
     },
 ]
+
+# اختياري: SITES=VOX,Scene يخلّي البوت يتابع المواقع دي بس
+_sites = [s.strip().lower() for s in os.getenv("SITES", "").split(",") if s.strip()]
+if _sites:
+    WATCHERS = [w for w in WATCHERS if w["name"].lower() in _sites]
 
 GENERIC_TEXT = {
     "", "view movie", "book", "book now", "book tickets", "get ticket", "get tickets",
@@ -132,11 +137,11 @@ def http_get(url, tries=2, timeout=25):
     raise last
 
 
-def cffi_get(url):
+def cffi_get(url, tries=3):
     """طلب بتقليد Chrome الحقيقي (بيعدّي حماية كتير من المتصفحات الآلية)."""
     from curl_cffi import requests as creq
     last = None
-    for _ in range(3):
+    for _ in range(tries):
         try:
             r = creq.get(url, impersonate="chrome", timeout=40)
             r.raise_for_status()
@@ -164,11 +169,22 @@ def fetch_html(url, render, impersonate=False):
 
 
 def fetch_json(url):
+    errors = []
+    try:
+        return json.loads(cffi_get(url, tries=2))
+    except Exception as e:
+        errors.append(f"curl_cffi: {str(e)[:120]}")
     try:
         return http_get(url).json()
     except Exception as e:
-        print(f"   (الطلب العادي فشل: {e}) بجرب بالمتصفح...")
-        return json.loads(browser_page(url, as_text=True))
+        errors.append(f"requests: {str(e)[:120]}")
+    txt = ""
+    try:
+        txt = browser_page(url, as_text=True)
+        return json.loads(txt)
+    except Exception as e:
+        errors.append(f"browser: {str(e)[:120]} | بداية الصفحة: {txt[:150]!r}")
+    raise RuntimeError(" || ".join(errors))
 
 
 # ---------------- تليجرام والحالة ----------------
@@ -405,7 +421,7 @@ def send_list(header, entries, limit=3800):
 
 
 def dump(state):
-    send("🧪 تيست: هبعتلك كل اللي موجود دلوقتي على المواقع الأربعة، وبعدها هتوصلك التحديثات بس.")
+    send("🧪 تيست: هبعتلك كل اللي موجود دلوقتي على المواقع، وبعدها هتوصلك التحديثات بس.")
     time.sleep(1.1)
     for w in WATCHERS:
         name = w["name"]

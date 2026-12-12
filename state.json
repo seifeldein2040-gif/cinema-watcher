@@ -141,7 +141,7 @@
    "url": "https://mavabrand.com/products/portable-high-frequency-wand"
   },
   "procap": {
-   "available": true,
+   "available": false,
    "title": "Thermal procap",
    "url": "https://mavabrand.com/products/procap"
   },
@@ -293,6 +293,11 @@
    "bookable": true,
    "title": "Hexed (CFC)",
    "url": "https://scenecinemas.com/english/cfc/movie-details/hexed.html"
+  },
+  "https://scenecinemas.com/english/cfc/movie-details/i-play-rocky.html": {
+   "bookable": true,
+   "title": "I Play Rocky (CFC)",
+   "url": "https://scenecinemas.com/english/cfc/movie-details/i-play-rocky.html"
   },
   "https://scenecinemas.com/english/cfc/movie-details/maserati-the-brothers.html": {
    "bookable": true,

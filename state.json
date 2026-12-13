@@ -61,7 +61,7 @@
    "url": "https://mavabrand.com/products/hair-life-spray"
   },
   "hair-oil-comb-applicator": {
-   "available": false,
+   "available": true,
    "title": "Hair oil comb applicator",
    "url": "https://mavabrand.com/products/hair-oil-comb-applicator"
   },
@@ -76,7 +76,7 @@
    "url": "https://mavabrand.com/products/healthy-hair-bundle-100-ml"
   },
   "heaven-detox-scalp-scrub": {
-   "available": true,
+   "available": false,
    "title": "Heaven detox scalp scrub",
    "url": "https://mavabrand.com/products/heaven-detox-scalp-scrub"
   },
@@ -116,7 +116,7 @@
    "url": "https://mavabrand.com/products/merida"
   },
   "miracle-touch": {
-   "available": true,
+   "available": false,
    "title": "Miracle touch",
    "url": "https://mavabrand.com/products/miracle-touch"
   },
@@ -140,8 +140,18 @@
    "title": "Portable high frequency wand",
    "url": "https://mavabrand.com/products/portable-high-frequency-wand"
   },
-  "procap": {
+  "power-of-mava-bundle-100-ml": {
    "available": false,
+   "title": "Power of Mava bundle - 100 ml",
+   "url": "https://mavabrand.com/products/power-of-mava-bundle-100-ml"
+  },
+  "power-of-mava-bundle-50-ml": {
+   "available": false,
+   "title": "Power of Mava bundle - 50 ml",
+   "url": "https://mavabrand.com/products/power-of-mava-bundle-50-ml"
+  },
+  "procap": {
+   "available": true,
    "title": "Thermal procap",
    "url": "https://mavabrand.com/products/procap"
   },

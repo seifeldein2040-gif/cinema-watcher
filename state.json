@@ -561,6 +561,11 @@
    "title": "River",
    "url": "https://egy.voxcinemas.com/movies/river"
   },
+  "https://egy.voxcinemas.com/movies/sonic-the-hedgehog-4": {
+   "bookable": false,
+   "title": "Sonic The Hedgehog 4",
+   "url": "https://egy.voxcinemas.com/movies/sonic-the-hedgehog-4"
+  },
   "https://egy.voxcinemas.com/movies/spider-man-brand-new-brand-new-day": {
    "bookable": true,
    "title": "Spider-Man: (Brand New) Brand New Day",

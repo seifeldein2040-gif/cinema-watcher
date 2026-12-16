@@ -446,6 +446,11 @@
    "title": "Above the Below",
    "url": "https://egy.voxcinemas.com/movies/above-the-below"
   },
+  "https://egy.voxcinemas.com/movies/artificial": {
+   "bookable": false,
+   "title": "Artificial",
+   "url": "https://egy.voxcinemas.com/movies/artificial"
+  },
   "https://egy.voxcinemas.com/movies/avengers-doomsday": {
    "bookable": true,
    "title": "Avengers: Doomsday",
@@ -600,6 +605,11 @@
    "bookable": true,
    "title": "Violent Night 2",
    "url": "https://egy.voxcinemas.com/movies/violent-night-2"
+  },
+  "https://egy.voxcinemas.com/movies/visitation": {
+   "bookable": false,
+   "title": "Visitation",
+   "url": "https://egy.voxcinemas.com/movies/visitation"
   },
   "https://egy.voxcinemas.com/movies/wala-kan-ala-el-bal-arabic": {
    "bookable": true,

@@ -222,6 +222,11 @@
    "title": "Avengers: Doomsday",
    "url": "https://www.premiere-cinemas.com/movie-details/5180.855/1"
   },
+  "https://www.premiere-cinemas.com/movie-details/6043.977/1": {
+   "bookable": true,
+   "title": "Focker In-Law",
+   "url": "https://www.premiere-cinemas.com/movie-details/6043.977/1"
+  },
   "https://www.premiere-cinemas.com/movie-details/6125.569/1": {
    "bookable": true,
    "title": "Hadoota",
@@ -268,6 +273,11 @@
    "bookable": true,
    "title": "Dune: Part One (Re-Release) (CFC)",
    "url": "https://scenecinemas.com/english/cfc/movie-details/dune-part-one-re-release.html"
+  },
+  "https://scenecinemas.com/english/cfc/movie-details/dune-part-three.html": {
+   "bookable": true,
+   "title": "Dune: Part Three (CFC)",
+   "url": "https://scenecinemas.com/english/cfc/movie-details/dune-part-three.html"
   },
   "https://scenecinemas.com/english/cfc/movie-details/dune-part-two-re-release.html": {
    "bookable": true,
@@ -363,6 +373,11 @@
    "bookable": true,
    "title": "Dune: Part One (Re-Release) (D5)",
    "url": "https://scenecinemas.com/english/d5/movie-details/dune-part-one-re-release.html"
+  },
+  "https://scenecinemas.com/english/d5/movie-details/dune-part-three.html": {
+   "bookable": true,
+   "title": "Dune: Part Three (D5)",
+   "url": "https://scenecinemas.com/english/d5/movie-details/dune-part-three.html"
   },
   "https://scenecinemas.com/english/d5/movie-details/dune-part-two-re-release.html": {
    "bookable": true,

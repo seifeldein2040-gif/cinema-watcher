@@ -81,7 +81,7 @@
    "url": "https://mavabrand.com/products/heaven-detox-scalp-scrub"
   },
   "herbal-miracle-touch": {
-   "available": true,
+   "available": false,
    "title": "Herbal Miracle touch hair oil",
    "url": "https://mavabrand.com/products/herbal-miracle-touch"
   },
@@ -319,6 +319,11 @@
    "title": "I Play Rocky (CFC)",
    "url": "https://scenecinemas.com/english/cfc/movie-details/i-play-rocky.html"
   },
+  "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html": {
+   "bookable": true,
+   "title": "Jumanji: Open World (CFC)",
+   "url": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html"
+  },
   "https://scenecinemas.com/english/cfc/movie-details/maserati-the-brothers.html": {
    "bookable": true,
    "title": "Maserati: The Brothers (CFC)",
@@ -408,6 +413,11 @@
    "bookable": true,
    "title": "I Play Rocky (D5)",
    "url": "https://scenecinemas.com/english/d5/movie-details/i-play-rocky.html"
+  },
+  "https://scenecinemas.com/english/d5/movie-details/jumanji-open-world.html": {
+   "bookable": true,
+   "title": "Jumanji: Open World (D5)",
+   "url": "https://scenecinemas.com/english/d5/movie-details/jumanji-open-world.html"
   },
   "https://scenecinemas.com/english/d5/movie-details/maserati-the-brothers.html": {
    "bookable": true,

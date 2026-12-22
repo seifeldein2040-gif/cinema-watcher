@@ -496,6 +496,11 @@
    "title": "Above the Below",
    "url": "https://egy.voxcinemas.com/movies/above-the-below"
   },
+  "https://egy.voxcinemas.com/movies/al-deif-11-arabic": {
+   "bookable": false,
+   "title": "Al Deif 11",
+   "url": "https://egy.voxcinemas.com/movies/al-deif-11-arabic"
+  },
   "https://egy.voxcinemas.com/movies/artificial": {
    "bookable": false,
    "title": "Artificial",
@@ -590,6 +595,11 @@
    "bookable": false,
    "title": "K-Pop: The Debut",
    "url": "https://egy.voxcinemas.com/movies/k-pop-the-debut"
+  },
+  "https://egy.voxcinemas.com/movies/king-hindi": {
+   "bookable": false,
+   "title": "King",
+   "url": "https://egy.voxcinemas.com/movies/king-hindi"
   },
   "https://egy.voxcinemas.com/movies/lela-bazit-khalis-arabic": {
    "bookable": true,

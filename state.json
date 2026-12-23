@@ -507,7 +507,7 @@
  },
  "VOX": {
   "https://egy.voxcinemas.com/movies/a-mouse-hunt-for-christmas": {
-   "bookable": false,
+   "bookable": true,
    "title": "A Mouse Hunt For Christmas",
    "url": "https://egy.voxcinemas.com/movies/a-mouse-hunt-for-christmas"
   },
@@ -517,7 +517,7 @@
    "url": "https://egy.voxcinemas.com/movies/above-the-below"
   },
   "https://egy.voxcinemas.com/movies/al-deif-11-arabic": {
-   "bookable": false,
+   "bookable": true,
    "title": "Al Deif 11",
    "url": "https://egy.voxcinemas.com/movies/al-deif-11-arabic"
   },
@@ -602,7 +602,7 @@
    "url": "https://egy.voxcinemas.com/movies/hexed"
   },
   "https://egy.voxcinemas.com/movies/jumanji-open-world": {
-   "bookable": false,
+   "bookable": true,
    "title": "Jumanji: Open World",
    "url": "https://egy.voxcinemas.com/movies/jumanji-open-world"
   },
@@ -617,7 +617,7 @@
    "url": "https://egy.voxcinemas.com/movies/k-pop-the-debut"
   },
   "https://egy.voxcinemas.com/movies/king-hindi": {
-   "bookable": false,
+   "bookable": true,
    "title": "King",
    "url": "https://egy.voxcinemas.com/movies/king-hindi"
   },
@@ -657,12 +657,12 @@
    "url": "https://egy.voxcinemas.com/movies/spider-man-brand-new-brand-new-day"
   },
   "https://egy.voxcinemas.com/movies/the-angry-birds-movie-3": {
-   "bookable": false,
+   "bookable": true,
    "title": "The Angry Birds Movie 3",
    "url": "https://egy.voxcinemas.com/movies/the-angry-birds-movie-3"
   },
   "https://egy.voxcinemas.com/movies/the-angry-birds-movie-3-arabic": {
-   "bookable": false,
+   "bookable": true,
    "title": "The Angry Birds Movie 3",
    "url": "https://egy.voxcinemas.com/movies/the-angry-birds-movie-3-arabic"
   },

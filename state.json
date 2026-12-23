@@ -506,6 +506,11 @@
   }
  },
  "VOX": {
+  "https://egy.voxcinemas.com/movies/a-mouse-hunt-for-christmas": {
+   "bookable": false,
+   "title": "A Mouse Hunt For Christmas",
+   "url": "https://egy.voxcinemas.com/movies/a-mouse-hunt-for-christmas"
+  },
   "https://egy.voxcinemas.com/movies/above-the-below": {
    "bookable": true,
    "title": "Above the Below",

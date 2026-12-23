@@ -1,7 +1,7 @@
 {
  "Mava": {
   "bamboo-brush": {
-   "available": false,
+   "available": true,
    "title": "Bamboo wooden brush",
    "url": "https://mavabrand.com/products/bamboo-brush"
   },
@@ -61,7 +61,7 @@
    "url": "https://mavabrand.com/products/hair-life-spray"
   },
   "hair-oil-comb-applicator": {
-   "available": false,
+   "available": true,
    "title": "Hair oil comb applicator",
    "url": "https://mavabrand.com/products/hair-oil-comb-applicator"
   },
@@ -76,12 +76,12 @@
    "url": "https://mavabrand.com/products/healthy-hair-bundle-100-ml"
   },
   "heaven-detox-scalp-scrub": {
-   "available": false,
+   "available": true,
    "title": "Heaven detox scalp scrub",
    "url": "https://mavabrand.com/products/heaven-detox-scalp-scrub"
   },
   "herbal-miracle-touch": {
-   "available": false,
+   "available": true,
    "title": "Herbal Miracle touch hair oil",
    "url": "https://mavabrand.com/products/herbal-miracle-touch"
   },
@@ -116,7 +116,7 @@
    "url": "https://mavabrand.com/products/merida"
   },
   "miracle-touch": {
-   "available": false,
+   "available": true,
    "title": "Miracle touch",
    "url": "https://mavabrand.com/products/miracle-touch"
   },
@@ -176,7 +176,7 @@
    "url": "https://mavabrand.com/products/that-girl-tote-bag"
   },
   "the-mava-chain-charms": {
-   "available": false,
+   "available": true,
    "title": "The Mava chain/charms",
    "url": "https://mavabrand.com/products/the-mava-chain-charms"
   },
@@ -196,7 +196,7 @@
    "url": "https://mavabrand.com/products/the-ultimate-hair-growth-bundle-100-ml"
   },
   "the-warm-cloud-jacket": {
-   "available": false,
+   "available": true,
    "title": "The warm cloud jacket",
    "url": "https://mavabrand.com/products/the-warm-cloud-jacket"
   }
@@ -339,6 +339,11 @@
    "title": "Grin (CFC)",
    "url": "https://scenecinemas.com/english/cfc/movie-details/grin.html"
   },
+  "https://scenecinemas.com/english/cfc/movie-details/guest-no-11.html": {
+   "bookable": true,
+   "title": "Guest 11 (CFC)",
+   "url": "https://scenecinemas.com/english/cfc/movie-details/guest-no-11.html"
+  },
   "https://scenecinemas.com/english/cfc/movie-details/hadoota-arabic.html": {
    "bookable": true,
    "title": "Hadoota (CFC)",
@@ -364,6 +369,11 @@
    "title": "Jumanji: Open World (CFC)",
    "url": "https://scenecinemas.com/english/cfc/movie-details/jumanji-open-world.html"
   },
+  "https://scenecinemas.com/english/cfc/movie-details/king-hindi.html": {
+   "bookable": true,
+   "title": "King (Hindi) (CFC)",
+   "url": "https://scenecinemas.com/english/cfc/movie-details/king-hindi.html"
+  },
   "https://scenecinemas.com/english/cfc/movie-details/maserati-the-brothers.html": {
    "bookable": true,
    "title": "Maserati: The Brothers (CFC)",
@@ -378,6 +388,16 @@
    "bookable": true,
    "title": "Spider-Man: (Brand New) Brand New Day (CFC)",
    "url": "https://scenecinemas.com/english/cfc/movie-details/spider-man-brand-new-brand-new-day.html"
+  },
+  "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3-arabic.html": {
+   "bookable": true,
+   "title": "The Angry Birds Movie 3 (Arabic) (CFC)",
+   "url": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3-arabic.html"
+  },
+  "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3.html": {
+   "bookable": true,
+   "title": "The Angry Birds Movie 3 (CFC)",
+   "url": "https://scenecinemas.com/english/cfc/movie-details/the-angry-birds-movie-3.html"
   },
   "https://scenecinemas.com/english/cfc/movie-details/the-cat-in-the-hat-arabic.html": {
    "bookable": true,
@@ -403,6 +423,11 @@
    "bookable": true,
    "title": "Wala Kan Ala Albal (CFC)",
    "url": "https://scenecinemas.com/english/cfc/movie-details/wala-kan-ala-albal.html"
+  },
+  "https://scenecinemas.com/english/d5/movie-details/a-mouse-hunt-for-christmas.html": {
+   "bookable": true,
+   "title": "A Mouse Hunt For Christmas (D5)",
+   "url": "https://scenecinemas.com/english/d5/movie-details/a-mouse-hunt-for-christmas.html"
   },
   "https://scenecinemas.com/english/d5/movie-details/avengers-doomsday-infinity-vision-sx-4dx.html": {
    "bookable": true,
@@ -439,6 +464,11 @@
    "title": "Focker In-Law (D5)",
    "url": "https://scenecinemas.com/english/d5/movie-details/focker-in-law.html"
   },
+  "https://scenecinemas.com/english/d5/movie-details/guest-no-11.html": {
+   "bookable": true,
+   "title": "Guest 11 (D5)",
+   "url": "https://scenecinemas.com/english/d5/movie-details/guest-no-11.html"
+  },
   "https://scenecinemas.com/english/d5/movie-details/hadoota-arabic.html": {
    "bookable": true,
    "title": "Hadoota (D5)",
@@ -473,6 +503,11 @@
    "bookable": true,
    "title": "Spider-Man: (Brand New) Brand New Day (D5)",
    "url": "https://scenecinemas.com/english/d5/movie-details/spider-man-brand-new-brand-new-day.html"
+  },
+  "https://scenecinemas.com/english/d5/movie-details/the-angry-birds-movie-3.html": {
+   "bookable": true,
+   "title": "The Angry Birds Movie 3 (D5)",
+   "url": "https://scenecinemas.com/english/d5/movie-details/the-angry-birds-movie-3.html"
   },
   "https://scenecinemas.com/english/d5/movie-details/the-cat-in-the-hat.html": {
    "bookable": true,

@@ -279,6 +279,11 @@
   }
  },
  "Scene": {
+  "https://scenecinemas.com/english/cfc/movie-details/a-mouse-hunt-for-christmas.html": {
+   "bookable": true,
+   "title": "A Mouse Hunt For Christmas (CFC)",
+   "url": "https://scenecinemas.com/english/cfc/movie-details/a-mouse-hunt-for-christmas.html"
+  },
   "https://scenecinemas.com/english/cfc/movie-details/above-the-below.html": {
    "bookable": true,
    "title": "Above the Below (CFC)",

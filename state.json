@@ -681,6 +681,11 @@
    "title": "Narnia: The Magician's Nephew",
    "url": "https://egy.voxcinemas.com/movies/narnia-the-magicians-nephew"
   },
+  "https://egy.voxcinemas.com/movies/pendulum": {
+   "bookable": false,
+   "title": "Pendulum",
+   "url": "https://egy.voxcinemas.com/movies/pendulum"
+  },
   "https://egy.voxcinemas.com/movies/river": {
    "bookable": false,
    "title": "River",

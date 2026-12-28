@@ -276,6 +276,11 @@
    "bookable": true,
    "title": "Dune: Part One",
    "url": "https://www.premiere-cinemas.com/movie-details/7245.743/1"
+  },
+  "https://www.premiere-cinemas.com/movie-details/9864.674/1": {
+   "bookable": true,
+   "title": "Mamsoos",
+   "url": "https://www.premiere-cinemas.com/movie-details/9864.674/1"
   }
  },
  "Scene": {
@@ -667,7 +672,7 @@
    "url": "https://egy.voxcinemas.com/movies/lela-bazit-khalis-arabic"
   },
   "https://egy.voxcinemas.com/movies/mamsous-arabic": {
-   "bookable": false,
+   "bookable": true,
    "title": "Mamsous",
    "url": "https://egy.voxcinemas.com/movies/mamsous-arabic"
   },

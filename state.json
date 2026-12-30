@@ -384,6 +384,11 @@
    "title": "King (Hindi) (CFC)",
    "url": "https://scenecinemas.com/english/cfc/movie-details/king-hindi.html"
   },
+  "https://scenecinemas.com/english/cfc/movie-details/mamsous-arabic.html": {
+   "bookable": true,
+   "title": "Mamsous (CFC)",
+   "url": "https://scenecinemas.com/english/cfc/movie-details/mamsous-arabic.html"
+  },
   "https://scenecinemas.com/english/cfc/movie-details/maserati-the-brothers.html": {
    "bookable": true,
    "title": "Maserati: The Brothers (CFC)",
@@ -498,6 +503,11 @@
    "bookable": true,
    "title": "Jumanji: Open World (D5)",
    "url": "https://scenecinemas.com/english/d5/movie-details/jumanji-open-world.html"
+  },
+  "https://scenecinemas.com/english/d5/movie-details/mamsous-arabic.html": {
+   "bookable": true,
+   "title": "Mamsous (D5)",
+   "url": "https://scenecinemas.com/english/d5/movie-details/mamsous-arabic.html"
   },
   "https://scenecinemas.com/english/d5/movie-details/maserati-the-brothers.html": {
    "bookable": true,

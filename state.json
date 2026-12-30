@@ -692,7 +692,7 @@
    "url": "https://egy.voxcinemas.com/movies/matloub-3a2eleyain-arabic"
   },
   "https://egy.voxcinemas.com/movies/monster-mia": {
-   "bookable": false,
+   "bookable": true,
    "title": "Monster Mia",
    "url": "https://egy.voxcinemas.com/movies/monster-mia"
   },
@@ -702,7 +702,7 @@
    "url": "https://egy.voxcinemas.com/movies/narnia-the-magicians-nephew"
   },
   "https://egy.voxcinemas.com/movies/pendulum": {
-   "bookable": false,
+   "bookable": true,
    "title": "Pendulum",
    "url": "https://egy.voxcinemas.com/movies/pendulum"
   },
@@ -712,7 +712,7 @@
    "url": "https://egy.voxcinemas.com/movies/river"
   },
   "https://egy.voxcinemas.com/movies/scorpion": {
-   "bookable": false,
+   "bookable": true,
    "title": "Scorpion",
    "url": "https://egy.voxcinemas.com/movies/scorpion"
   },

@@ -691,6 +691,11 @@
    "title": "Matloub 3a2eleyain",
    "url": "https://egy.voxcinemas.com/movies/matloub-3a2eleyain-arabic"
   },
+  "https://egy.voxcinemas.com/movies/monster-mia": {
+   "bookable": false,
+   "title": "Monster Mia",
+   "url": "https://egy.voxcinemas.com/movies/monster-mia"
+  },
   "https://egy.voxcinemas.com/movies/narnia-the-magicians-nephew": {
    "bookable": false,
    "title": "Narnia: The Magician's Nephew",
@@ -705,6 +710,11 @@
    "bookable": false,
    "title": "River",
    "url": "https://egy.voxcinemas.com/movies/river"
+  },
+  "https://egy.voxcinemas.com/movies/scorpion": {
+   "bookable": false,
+   "title": "Scorpion",
+   "url": "https://egy.voxcinemas.com/movies/scorpion"
   },
   "https://egy.voxcinemas.com/movies/sonic-the-hedgehog-4": {
    "bookable": false,

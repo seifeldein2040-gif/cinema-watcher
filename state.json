@@ -1,7 +1,7 @@
 {
  "Mava": {
   "bamboo-brush": {
-   "available": true,
+   "available": false,
    "title": "Bamboo wooden brush",
    "url": "https://mavabrand.com/products/bamboo-brush"
   },
@@ -16,7 +16,7 @@
    "url": "https://mavabrand.com/products/black-cap-copy"
   },
   "black-magic": {
-   "available": false,
+   "available": true,
    "title": "Black magic hair oil",
    "url": "https://mavabrand.com/products/black-magic"
   },
@@ -31,7 +31,7 @@
    "url": "https://mavabrand.com/products/complete-hair-care-bundle-100-ml"
   },
   "derma-stamp": {
-   "available": true,
+   "available": false,
    "title": "Derma stamp",
    "url": "https://mavabrand.com/products/derma-stamp"
   },
@@ -66,7 +66,7 @@
    "url": "https://mavabrand.com/products/hair-oil-comb-applicator"
   },
   "healthy-hair-bundle-1": {
-   "available": false,
+   "available": true,
    "title": "Healthy hair bundle 50 ml",
    "url": "https://mavabrand.com/products/healthy-hair-bundle-1"
   },
@@ -76,12 +76,12 @@
    "url": "https://mavabrand.com/products/healthy-hair-bundle-100-ml"
   },
   "heaven-detox-scalp-scrub": {
-   "available": true,
+   "available": false,
    "title": "Heaven detox scalp scrub",
    "url": "https://mavabrand.com/products/heaven-detox-scalp-scrub"
   },
   "herbal-miracle-touch": {
-   "available": false,
+   "available": true,
    "title": "Herbal Miracle touch hair oil",
    "url": "https://mavabrand.com/products/herbal-miracle-touch"
   },
@@ -111,17 +111,17 @@
    "url": "https://mavabrand.com/products/mayar-s-favourites-100-ml"
   },
   "merida": {
-   "available": false,
+   "available": true,
    "title": "Merida",
    "url": "https://mavabrand.com/products/merida"
   },
   "miracle-touch": {
-   "available": false,
+   "available": true,
    "title": "Miracle touch",
    "url": "https://mavabrand.com/products/miracle-touch"
   },
   "mulan": {
-   "available": false,
+   "available": true,
    "title": "Mulan hair oil",
    "url": "https://mavabrand.com/products/mulan"
   },
@@ -146,7 +146,7 @@
    "url": "https://mavabrand.com/products/power-of-mava-bundle-100-ml"
   },
   "power-of-mava-bundle-50-ml": {
-   "available": false,
+   "available": true,
    "title": "Power of Mava bundle - 50 ml",
    "url": "https://mavabrand.com/products/power-of-mava-bundle-50-ml"
   },
@@ -156,7 +156,7 @@
    "url": "https://mavabrand.com/products/procap"
   },
   "rapunzel": {
-   "available": false,
+   "available": true,
    "title": "Rapunzel hair growth oil",
    "url": "https://mavabrand.com/products/rapunzel"
   },
@@ -186,7 +186,7 @@
    "url": "https://mavabrand.com/products/the-mava-tote-bag"
   },
   "the-ultimate-hair-growth-bundle-1": {
-   "available": false,
+   "available": true,
    "title": "The ultimate hair growth bundle 50 ml",
    "url": "https://mavabrand.com/products/the-ultimate-hair-growth-bundle-1"
   },

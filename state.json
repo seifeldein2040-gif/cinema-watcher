@@ -399,6 +399,16 @@
    "title": "Matloub Aelyan (CFC)",
    "url": "https://scenecinemas.com/english/cfc/movie-details/matloub-aelyan.html"
   },
+  "https://scenecinemas.com/english/cfc/movie-details/monster-mia.html": {
+   "bookable": true,
+   "title": "Monster Mia (CFC)",
+   "url": "https://scenecinemas.com/english/cfc/movie-details/monster-mia.html"
+  },
+  "https://scenecinemas.com/english/cfc/movie-details/pendulum.html": {
+   "bookable": true,
+   "title": "Pendulum (CFC)",
+   "url": "https://scenecinemas.com/english/cfc/movie-details/pendulum.html"
+  },
   "https://scenecinemas.com/english/cfc/movie-details/spider-man-brand-new-brand-new-day.html": {
    "bookable": true,
    "title": "Spider-Man: (Brand New) Brand New Day (CFC)",
@@ -518,6 +528,11 @@
    "bookable": true,
    "title": "Matloub Aelyan (D5)",
    "url": "https://scenecinemas.com/english/d5/movie-details/matloub-aelyan.html"
+  },
+  "https://scenecinemas.com/english/d5/movie-details/pendulum.html": {
+   "bookable": true,
+   "title": "Pendulum (D5)",
+   "url": "https://scenecinemas.com/english/d5/movie-details/pendulum.html"
   },
   "https://scenecinemas.com/english/d5/movie-details/spider-man-brand-new-brand-new-day.html": {
    "bookable": true,

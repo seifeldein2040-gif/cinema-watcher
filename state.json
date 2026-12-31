@@ -16,7 +16,7 @@
    "url": "https://mavabrand.com/products/black-cap-copy"
   },
   "black-magic": {
-   "available": true,
+   "available": false,
    "title": "Black magic hair oil",
    "url": "https://mavabrand.com/products/black-magic"
   },
@@ -66,7 +66,7 @@
    "url": "https://mavabrand.com/products/hair-oil-comb-applicator"
   },
   "healthy-hair-bundle-1": {
-   "available": true,
+   "available": false,
    "title": "Healthy hair bundle 50 ml",
    "url": "https://mavabrand.com/products/healthy-hair-bundle-1"
   },
@@ -146,7 +146,7 @@
    "url": "https://mavabrand.com/products/power-of-mava-bundle-100-ml"
   },
   "power-of-mava-bundle-50-ml": {
-   "available": true,
+   "available": false,
    "title": "Power of Mava bundle - 50 ml",
    "url": "https://mavabrand.com/products/power-of-mava-bundle-50-ml"
   },
@@ -156,17 +156,17 @@
    "url": "https://mavabrand.com/products/procap"
   },
   "rapunzel": {
-   "available": true,
+   "available": false,
    "title": "Rapunzel hair growth oil",
    "url": "https://mavabrand.com/products/rapunzel"
   },
   "renewed-growth-spray": {
-   "available": true,
+   "available": false,
    "title": "Renewed growth spray",
    "url": "https://mavabrand.com/products/renewed-growth-spray"
   },
   "slicon-scalp-brush": {
-   "available": true,
+   "available": false,
    "title": "slicon scalp brush",
    "url": "https://mavabrand.com/products/slicon-scalp-brush"
   },
@@ -186,7 +186,7 @@
    "url": "https://mavabrand.com/products/the-mava-tote-bag"
   },
   "the-ultimate-hair-growth-bundle-1": {
-   "available": true,
+   "available": false,
    "title": "The ultimate hair growth bundle 50 ml",
    "url": "https://mavabrand.com/products/the-ultimate-hair-growth-bundle-1"
   },

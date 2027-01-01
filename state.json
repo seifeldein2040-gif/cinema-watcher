@@ -61,7 +61,7 @@
    "url": "https://mavabrand.com/products/hair-life-spray"
   },
   "hair-oil-comb-applicator": {
-   "available": true,
+   "available": false,
    "title": "Hair oil comb applicator",
    "url": "https://mavabrand.com/products/hair-oil-comb-applicator"
   },
@@ -81,7 +81,7 @@
    "url": "https://mavabrand.com/products/heaven-detox-scalp-scrub"
   },
   "herbal-miracle-touch": {
-   "available": true,
+   "available": false,
    "title": "Herbal Miracle touch hair oil",
    "url": "https://mavabrand.com/products/herbal-miracle-touch"
   },
@@ -116,7 +116,7 @@
    "url": "https://mavabrand.com/products/merida"
   },
   "miracle-touch": {
-   "available": true,
+   "available": false,
    "title": "Miracle touch",
    "url": "https://mavabrand.com/products/miracle-touch"
   },
